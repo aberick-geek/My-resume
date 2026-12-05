@@ -1,0 +1,144 @@
+{
+  "profile": {
+    "firstName": "Aberick Keiver",
+    "lastName": "Ndemmenou Tiodjio",
+    "shortName": "Aberick Ndemmenou",
+    "photo": "img/aberick.jpg",
+    "photoAlt": { "en": "Portrait of Aberick Ndemmenou at his desk", "de": "Porträt von Aberick Ndemmenou an seinem Schreibtisch" },
+    "status": { "en": "Available now · Berlin", "de": "Ab sofort verfügbar · Berlin" },
+    "role": { "en": "IT Working Student · Networks & Systems · Web & Mobile Development", "de": "Werkstudent IT · Netzwerk & Systeme · Web- & Mobile-Entwicklung" },
+    "lead": {
+      "en": "Computer Engineering student at BHT Berlin. I currently set up workstations and connect them to the network in the IT infrastructure project of a Berlin hospital. Before that, I spent two years building web and mobile front-ends (React Native, TypeScript), ending as project lead.",
+      "de": "Student der Technischen Informatik an der BHT Berlin. Aktuell richte ich im IT-Infrastrukturprojekt eines Berliner Krankenhauses Arbeitsplätze ein und binde sie ins Netzwerk ein. Davor habe ich zwei Jahre Web- und Mobile-Front-Ends entwickelt (React Native, TypeScript), zuletzt als Projektleiter."
+    },
+    "seeking": {
+      "en": "Looking for: working student (up to 20 h/week during the semester), internship, apprenticeship or junior role – in IT administration, networks & security or web/mobile development.",
+      "de": "Ich suche: Werkstudentenstelle (bis 20 Std./Woche im Semester), Praktikum, Ausbildung oder Junior-Stelle – in IT-Administration, Netzwerk & Sicherheit oder Web-/Mobile-Entwicklung."
+    },
+    "cv": "Lebenslauf-Aberick-Ndemmenou.pdf"
+  },
+  "facts": [
+    { "title": { "en": "Hospital IT infrastructure", "de": "Krankenhaus-IT-Infrastruktur" }, "text": { "en": "Thin clients, IGEL OS, network integration – since Nov 2025", "de": "Thin Clients, IGEL OS, Netzwerkeinbindung – seit Nov. 2025" } },
+    { "title": { "en": "2 years front-end dev", "de": "2 Jahre Front-End-Entwicklung" }, "text": { "en": "Web & mobile at Nobisoft, promoted to project lead", "de": "Web & Mobile bei Nobisoft, Beförderung zum Projektleiter" } },
+    { "title": { "en": "Computer Engineering", "de": "Technische Informatik" }, "text": { "en": "BHT Berlin, 3rd semester (Embedded Systems)", "de": "BHT Berlin, 3. Fachsemester (Embedded Systems)" } },
+    { "title": { "en": "German C1", "de": "Deutsch C1" }, "text": { "en": "French native · English: good", "de": "Französisch Muttersprache · Englisch gut" } }
+  ],
+  "experience": [
+    {
+      "title": { "en": "IT Helper – Hospital Infrastructure Project", "de": "IT-Helfer im Infrastrukturprojekt" },
+      "org": { "en": "studyheads (GVO Young Professionals GmbH) · assignment at Alexianer, hospital in Berlin-Mitte", "de": "studyheads (GVO Young Professionals GmbH) · Einsatz bei den Alexianern, Krankenhaus in Berlin-Mitte" },
+      "when": { "en": "Nov 2025 – present", "de": "seit Nov. 2025" },
+      "bullets": [
+        { "en": "Installed and configured IGEL OS (Linux) on Lenovo M75q Gen 5 thin clients and integrated them into the central network via IP address.", "de": "Installation und Konfiguration von IGEL OS (Linux) auf Lenovo-M75q-Gen-5-Thin-Clients und Einbindung ins zentrale Netzwerk per IP-Adresse." },
+        { "en": "Network configuration and naming of workstations; replaced processors and other hardware.", "de": "Netzwerkkonfiguration und Benennung der Arbeitsplätze; Tausch von Prozessoren und weiterer Hardware." },
+        { "en": "Installed peripherals such as Zebra scanners and COM adapters.", "de": "Anschluss von Peripherie wie Zebra-Scannern und COM-Adaptern." },
+        { "en": "Technical documentation: serial numbers, locations, tracking in Excel.", "de": "Technische Dokumentation: Seriennummern, Standorte, Nachverfolgung in Excel." },
+        { "en": "Decommissioned old systems in compliance with data-protection rules; coordinated with the project team.", "de": "Datenschutzgerechter Rückbau alter Systeme; Abstimmung im Projektteam." }
+      ],
+      "quote": "„stets zu unserer vollsten Zufriedenheit“",
+      "quoteCaption": { "en": "Interim reference, 31 Aug 2026 – the highest rating in German references", "de": "Zwischenzeugnis vom 31.08.2026 – die beste Bewertungsstufe" },
+      "note": { "en": "This project sparked my interest in network administration and IT security, which is now my main focus alongside development.", "de": "Durch dieses Projekt habe ich mein Interesse an Netzwerkadministration und IT-Sicherheit entdeckt – heute mein Schwerpunkt neben der Entwicklung." },
+      "tags": ["IGEL OS", "Linux", "TCP/IP", "Thin Clients", "Hardware", "IT documentation | IT-Dokumentation"]
+    },
+    {
+      "title": { "en": "Cashier (part-time)", "de": "Kassierer (Aushilfe)" },
+      "org": { "en": "HELLWEG Baumarkt, Berlin", "de": "HELLWEG Baumarkt, Berlin" },
+      "when": { "en": "Jul 2025 – Nov 2025", "de": "Jul. 2025 – Nov. 2025" },
+      "bullets": [
+        { "en": "Checkout and customer service in German alongside my studies.", "de": "Kasse und Kundenservice auf Deutsch neben dem Studium." }
+      ],
+      "quote": "",
+      "quoteCaption": { "en": "", "de": "" },
+      "note": { "en": "", "de": "" },
+      "tags": []
+    },
+    {
+      "title": { "en": "Front-End Developer Web & Mobile, later Project Lead", "de": "Front-End-Entwickler Web & Mobile, zuletzt Projektleiter" },
+      "org": { "en": "Nobisoft SARL (web & mobile agency), Douala, Cameroon", "de": "Nobisoft SARL (Web- und Mobile-Agentur), Douala, Kamerun" },
+      "when": { "en": "Oct 2022 – Sep 2024", "de": "Okt. 2022 – Sep. 2024" },
+      "bullets": [
+        { "en": "Built the complete front-end of the “Bridge Connector” app (React Native, TypeScript, GraphQL) for Android and iOS, published on Google Play.", "de": "Komplettes Front-End der App „Bridge Connector“ (React Native, TypeScript, GraphQL) für Android und iOS, im Google Play Store veröffentlicht." },
+        { "en": "In-app chat, real-time notifications (PubNub), payment APIs (CinetPay, InTouch), REST and GraphQL integration.", "de": "In-App-Chat, Echtzeit-Benachrichtigungen (PubNub), Zahlungs-APIs (CinetPay, InTouch), Anbindung von REST und GraphQL." },
+        { "en": "Promoted to project lead: client coordination, planning, testing and bug fixing.", "de": "Beförderung zum Projektleiter: Kundenabstimmung, Planung, Tests und Fehlerbehebung." }
+      ],
+      "quote": "",
+      "quoteCaption": { "en": "", "de": "" },
+      "note": { "en": "", "de": "" },
+      "tags": ["React Native", "TypeScript", "GraphQL", "PubNub", "REST"]
+    },
+    {
+      "title": { "en": "Full-Stack Web Development Intern", "de": "Praktikant Fullstack-Webentwicklung" },
+      "org": { "en": "Nobisoft SARL, Douala, Cameroon", "de": "Nobisoft SARL, Douala, Kamerun" },
+      "when": { "en": "Aug 2022 – Sep 2022", "de": "Aug. 2022 – Sep. 2022" },
+      "bullets": [
+        { "en": "Promotional websites (HTML, CSS, JavaScript, PHP) and a first online payment integration.", "de": "Werbewebsites (HTML, CSS, JavaScript, PHP) und eine erste Online-Zahlungsintegration." }
+      ],
+      "quote": "",
+      "quoteCaption": { "en": "", "de": "" },
+      "note": { "en": "", "de": "" },
+      "tags": []
+    }
+  ],
+  "projects": [
+    {
+      "title": { "en": "Chateyamo – data-saving encrypted messenger", "de": "Chateyamo – datensparsamer, verschlüsselter Messenger" },
+      "kind": { "en": "Personal project", "de": "Eigenes Projekt" },
+      "year": "2026",
+      "desc": {
+        "en": "End-to-end encrypted messenger (text, voice messages, photos, calls), optimised for low data usage between Cameroon and Germany and installable as a Progressive Web App. Personal project, from the app to the self-hosted Linux server.",
+        "de": "Ende-zu-Ende-verschlüsselter Messenger (Text, Sprachnachrichten, Fotos, Anrufe), optimiert für geringen Datenverbrauch zwischen Kamerun und Deutschland und als Progressive Web App installierbar. Eigenes Projekt – von der App bis zum selbst betriebenen Linux-Server."
+      },
+      "tags": ["Expo / React Native", "TypeScript", "Node.js", "libsodium", "WebRTC", "Linux · Oracle Cloud", "Caddy"],
+      "image": "img/chateyamo.svg",
+      "imageAlt": { "en": "Chateyamo – illustration of an end-to-end encrypted chat", "de": "Chateyamo – Illustration eines Ende-zu-Ende-verschlüsselten Chats" },
+      "imageStyle": "cover",
+      "imageBg": "#0b1730",
+      "link": "https://messagerie-eco.duckdns.org/installer",
+      "linkLabel": { "en": "Installation guide (French)", "de": "Installationsanleitung (Französisch)" }
+    },
+    {
+      "title": { "en": "Bridge Connector – marketplace app", "de": "Bridge Connector – Marktplatz-App" },
+      "kind": { "en": "Professional project · Nobisoft", "de": "Berufliches Projekt · Nobisoft" },
+      "year": "2024",
+      "desc": {
+        "en": "Marketplace app connecting craftspeople and project owners: calls for tenders, contracts and payments in stages. I built the complete mobile front-end for Android and iOS, including chat, real-time notifications and payment integration.",
+        "de": "Marktplatz-App, die Handwerker und Bauherren verbindet: Ausschreibungen, Verträge und Zahlungen in Etappen. Ich habe das komplette mobile Front-End für Android und iOS umgesetzt, inklusive Chat, Echtzeit-Benachrichtigungen und Zahlungsanbindung."
+      },
+      "tags": ["React Native", "TypeScript", "GraphQL", "RedwoodJS", "PubNub", "CinetPay"],
+      "image": "img/bridge-connector.jpg",
+      "imageAlt": { "en": "Bridge Connector app: home feed with project posts", "de": "Bridge-Connector-App: Startseite mit Projektbeiträgen" },
+      "imageStyle": "phone",
+      "imageBg": "#0a8fd1",
+      "link": "https://play.google.com/store/apps/details?id=com.bridgeconnector.app",
+      "linkLabel": { "en": "View on Google Play", "de": "Im Google Play Store ansehen" }
+    }
+  ],
+  "skills": [
+    { "name": { "en": "Networks & Systems", "de": "Netzwerk & Systeme" }, "items": ["Linux (IGEL OS, Oracle Linux)", "IP network configuration | IP-Netzwerkkonfiguration", "Thin Clients", "Hardware installation | Hardware-Installation", "systemd", "Caddy / HTTPS", "IT documentation | IT-Dokumentation"] },
+    { "name": { "en": "Web & Mobile", "de": "Web & Mobile" }, "items": ["React Native", "Expo", "React", "Next.js", "TypeScript", "JavaScript", "GraphQL", "REST APIs", "HTML / CSS"] },
+    { "name": { "en": "Tools & other languages", "de": "Tools & weitere Sprachen" }, "items": ["Node.js", "Java", "Kotlin", "PHP", "Git / GitHub", "Figma", "Software testing | Software-Tests"] }
+  ],
+  "languages": [
+    { "name": { "en": "German", "de": "Deutsch" }, "level": { "en": "C1 (telc Deutsch C1 Hochschule, 2025)", "de": "C1 (telc Deutsch C1 Hochschule, 2025)" } },
+    { "name": { "en": "French", "de": "Französisch" }, "level": { "en": "Native", "de": "Muttersprache" } },
+    { "name": { "en": "English", "de": "Englisch" }, "level": { "en": "Good, spoken and written", "de": "Gut in Wort und Schrift" } }
+  ],
+  "education": [
+    { "when": { "en": "Oct 2025 – present", "de": "seit Okt. 2025" }, "title": { "en": "Bachelor in Computer Engineering (Technische Informatik – Embedded Systems)", "de": "Bachelor Technische Informatik (Embedded Systems)" }, "org": { "en": "Berliner Hochschule für Technik (BHT), Berlin · 3rd semester, expected graduation 2029", "de": "Berliner Hochschule für Technik (BHT), Berlin · 3. Fachsemester, voraussichtlicher Abschluss 2029" } },
+    { "when": { "en": "Oct 2019 – Apr 2021", "de": "Okt. 2019 – Apr. 2021" }, "title": { "en": "Academic Bachelor in Computer Science", "de": "Akademischer Bachelor in Informatik" }, "org": { "en": "University of Douala, Cameroon", "de": "Universität Douala, Kamerun" } },
+    { "when": { "en": "2018 – 2019", "de": "2018 – 2019" }, "title": { "en": "Scientific Baccalaureate (Mathematics & Physics)", "de": "Naturwissenschaftliches Abitur (Baccalauréat C, Mathematik/Physik)" }, "org": { "en": "Lycée bilingue de Mambanda, Cameroon", "de": "Lycée bilingue de Mambanda, Kamerun" } }
+  ],
+  "contact": {
+    "lead": {
+      "en": "I’m available immediately for working student, internship, apprenticeship or junior positions in Berlin. The fastest way to reach me is by email.",
+      "de": "Ich bin ab sofort verfügbar für Werkstudenten-, Praktikums-, Ausbildungs- oder Junior-Stellen in Berlin. Am schnellsten erreichen Sie mich per E-Mail."
+    },
+    "email": "ndemmenouke@gmail.com",
+    "phone": "+49 157 32209578",
+    "linkedin": "https://www.linkedin.com/in/aberick-keiver-ndemmenou-tiodjio-a2036a238/",
+    "linkedinLabel": "aberick-keiver-ndemmenou-tiodjio",
+    "github": "https://github.com/aberick-geek",
+    "githubLabel": "aberick-geek",
+    "location": { "en": "Berlin, Germany", "de": "Berlin, Deutschland" }
+  }
+}

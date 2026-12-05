@@ -14,6 +14,7 @@
   <meta property="og:description" content="Networks & Systems · Web & Mobile Development · Computer Engineering at BHT Berlin" />
   <meta property="og:url" content="https://keiver.vercel.app/" />
   <meta property="og:image" content="https://keiver.vercel.app/img/aberick.jpg" />
+  <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
   <link rel="stylesheet" href="css/style.css" />
   <script type="application/ld+json">
   {
@@ -32,28 +33,33 @@
   </script>
 </head>
 <body>
-  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <a class="skip" href="#main" data-ui="skip">Skip to content</a>
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="Aberick Ndemmenou – home">
+      <a class="brand" href="#top">
         <span class="brand-mark" aria-hidden="true">AN</span>
-        <span class="brand-name">Aberick Ndemmenou</span>
+        <span class="brand-name" id="brand-name">Aberick Ndemmenou</span>
       </a>
       <nav class="nav" id="nav" aria-label="Main">
-        <a href="#experience" data-i18n="nav.experience">Experience</a>
-        <a href="#projects" data-i18n="nav.projects">Projects</a>
-        <a href="#skills" data-i18n="nav.skills">Skills</a>
-        <a href="#education" data-i18n="nav.education">Education</a>
-        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <a href="#experience" data-ui="nav.experience">Experience</a>
+        <a href="#projects" data-ui="nav.projects">Projects</a>
+        <a href="#skills" data-ui="nav.skills">Skills</a>
+        <a href="#education" data-ui="nav.education">Education</a>
+        <a href="#contact" data-ui="nav.contact">Contact</a>
       </nav>
       <div class="header-actions">
         <div class="lang" role="group" aria-label="Language / Sprache">
           <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
           <button type="button" data-lang="de" aria-pressed="false" lang="de">DE</button>
         </div>
-        <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false">
-          <span class="sr-only" data-i18n="menu">Menu</span>
+        <button class="icon-btn theme-btn" type="button" aria-pressed="false">
+          <span class="sr-only" data-ui="theme">Dark mode</span>
+          <svg class="i-moon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          <svg class="i-sun" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" type="button" aria-controls="nav" aria-expanded="false">
+          <span class="sr-only" data-ui="menu">Menu</span>
           <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         </button>
       </div>
@@ -61,262 +67,16 @@
   </header>
 
   <main id="main">
-    <!-- HERO -->
-    <section class="hero" id="top">
-      <div class="wrap hero-grid">
-        <div class="hero-text">
-          <p class="status"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.status">Available now · Berlin</span></p>
-          <h1>Aberick Keiver<br />Ndemmenou Tiodjio</h1>
-          <p class="role" data-i18n="hero.role">IT Working Student · Networks &amp; Systems · Web &amp; Mobile Development</p>
-          <p class="lead" data-i18n="hero.lead">Computer Engineering student at BHT Berlin. I currently set up workstations and connect them to the network in the IT infrastructure project of a Berlin hospital. Before that, I spent two years building web and mobile front-ends (React Native, TypeScript), ending as project lead.</p>
-          <p class="seeking" data-i18n="hero.seeking">Looking for: working student (up to 20 h/week during the semester), internship, apprenticeship or junior role – in IT administration, networks &amp; security or web/mobile development.</p>
-          <div class="cta">
-            <a class="btn btn-primary" href="Lebenslauf-Aberick-Ndemmenou.pdf" download>
-              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <span data-i18n="cta.cv">Download CV (PDF)</span>
-            </a>
-            <a class="btn btn-ghost" href="#contact" data-i18n="cta.contact">Get in touch</a>
-          </div>
-          <ul class="social" aria-label="Profiles">
-            <li><a href="https://www.linkedin.com/in/aberick-keiver-ndemmenou-tiodjio-a2036a238/" rel="noopener" target="_blank">LinkedIn</a></li>
-            <li><a href="https://github.com/aberick-geek" rel="noopener" target="_blank">GitHub</a></li>
-            <li><a href="mailto:ndemmenouke@gmail.com">ndemmenouke@gmail.com</a></li>
-          </ul>
-        </div>
-        <figure class="hero-photo">
-          <img src="img/aberick.jpg" width="640" height="960" alt="Portrait of Aberick Ndemmenou at his desk" data-i18n-alt="hero.photoAlt" fetchpriority="high" />
-        </figure>
-      </div>
-    </section>
-
-    <!-- KEY FACTS -->
-    <section class="facts" aria-label="Key facts" data-i18n-aria="facts.label">
-      <div class="wrap facts-grid">
-        <div class="fact"><strong data-i18n="facts.1t">Hospital IT infrastructure</strong><span data-i18n="facts.1d">Thin clients, IGEL OS, network integration – since Nov 2025</span></div>
-        <div class="fact"><strong data-i18n="facts.2t">2 years front-end dev</strong><span data-i18n="facts.2d">Web &amp; mobile at Nobisoft, promoted to project lead</span></div>
-        <div class="fact"><strong data-i18n="facts.3t">Computer Engineering</strong><span data-i18n="facts.3d">BHT Berlin, 3rd semester (Embedded Systems)</span></div>
-        <div class="fact"><strong data-i18n="facts.4t">German C1</strong><span data-i18n="facts.4d">French native · English: good</span></div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section class="section" id="experience" aria-labelledby="h-exp">
-      <div class="wrap">
-        <h2 id="h-exp" data-i18n="exp.title">Experience</h2>
-        <ol class="timeline">
-          <li class="job">
-            <div class="job-head">
-              <div>
-                <h3 data-i18n="exp.1.title">IT Helper – Hospital Infrastructure Project</h3>
-                <p class="org" data-i18n="exp.1.org">studyheads (GVO Young Professionals GmbH) · assignment at Alexianer, hospital in Berlin-Mitte</p>
-              </div>
-              <p class="when" data-i18n="exp.1.when">Nov 2025 – present</p>
-            </div>
-            <ul class="bullets">
-              <li data-i18n="exp.1.b1">Installed and configured IGEL OS (Linux) on Lenovo M75q Gen 5 thin clients and integrated them into the central network via IP address.</li>
-              <li data-i18n="exp.1.b2">Network configuration and naming of workstations; replaced processors and other hardware.</li>
-              <li data-i18n="exp.1.b3">Installed peripherals such as Zebra scanners and COM adapters.</li>
-              <li data-i18n="exp.1.b4">Technical documentation: serial numbers, locations, tracking in Excel.</li>
-              <li data-i18n="exp.1.b5">Decommissioned old systems in compliance with data-protection rules; coordinated with the project team.</li>
-            </ul>
-            <blockquote class="quote">
-              <p lang="de">„stets zu unserer vollsten Zufriedenheit“</p>
-              <footer data-i18n="exp.1.quote">Interim reference, 31 Aug 2026 – the highest rating in German references</footer>
-            </blockquote>
-            <p class="note" data-i18n="exp.1.note">This project sparked my interest in network administration and IT security, which is now my main focus alongside development.</p>
-            <ul class="tags" aria-label="Technologies"><li>IGEL OS</li><li>Linux</li><li>TCP/IP</li><li>Thin Clients</li><li>Hardware</li><li data-i18n="tag.doc">IT documentation</li></ul>
-          </li>
-
-          <li class="job">
-            <div class="job-head">
-              <div>
-                <h3 data-i18n="exp.2.title">Cashier (part-time)</h3>
-                <p class="org">HELLWEG Baumarkt, Berlin</p>
-              </div>
-              <p class="when" data-i18n="exp.2.when">Jul 2025 – Nov 2025</p>
-            </div>
-            <ul class="bullets">
-              <li data-i18n="exp.2.b1">Checkout and customer service in German alongside my studies.</li>
-            </ul>
-          </li>
-
-          <li class="job">
-            <div class="job-head">
-              <div>
-                <h3 data-i18n="exp.3.title">Front-End Developer Web &amp; Mobile, later Project Lead</h3>
-                <p class="org" data-i18n="exp.3.org">Nobisoft SARL (web &amp; mobile agency), Douala, Cameroon</p>
-              </div>
-              <p class="when" data-i18n="exp.3.when">Oct 2022 – Sep 2024</p>
-            </div>
-            <ul class="bullets">
-              <li data-i18n="exp.3.b1">Built the complete front-end of the “Bridge Connector” app (React Native, TypeScript, GraphQL) for Android and iOS, published on Google Play.</li>
-              <li data-i18n="exp.3.b2">In-app chat, real-time notifications (PubNub), payment APIs (CinetPay, InTouch), REST and GraphQL integration.</li>
-              <li data-i18n="exp.3.b3">Promoted to project lead: client coordination, planning, testing and bug fixing.</li>
-            </ul>
-            <ul class="tags" aria-label="Technologies"><li>React Native</li><li>TypeScript</li><li>GraphQL</li><li>PubNub</li><li>REST</li></ul>
-          </li>
-
-          <li class="job">
-            <div class="job-head">
-              <div>
-                <h3 data-i18n="exp.4.title">Full-Stack Web Development Intern</h3>
-                <p class="org" data-i18n="exp.4.org">Nobisoft SARL, Douala, Cameroon</p>
-              </div>
-              <p class="when" data-i18n="exp.4.when">Aug 2022 – Sep 2022</p>
-            </div>
-            <ul class="bullets">
-              <li data-i18n="exp.4.b1">Promotional websites (HTML, CSS, JavaScript, PHP) and a first online payment integration.</li>
-            </ul>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section class="section alt" id="projects" aria-labelledby="h-proj">
-      <div class="wrap">
-        <h2 id="h-proj" data-i18n="proj.title">Projects</h2>
-        <div class="projects">
-          <article class="project">
-            <div class="project-media media-chateyamo">
-              <svg viewBox="0 0 480 300" role="img" aria-labelledby="chat-svg-t">
-                <title id="chat-svg-t">Chateyamo – illustration of an end-to-end encrypted chat</title>
-                <defs>
-                  <linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1730"/><stop offset="1" stop-color="#1d2f5e"/></linearGradient>
-                </defs>
-                <rect width="480" height="300" fill="url(#cg)"/>
-                <g fill="none" stroke="#2c4278" stroke-width="1">
-                  <path d="M0 60h480M0 120h480M0 180h480M0 240h480M80 0v300M160 0v300M240 0v300M320 0v300M400 0v300"/>
-                </g>
-                <g transform="translate(70 0)">
-                  <rect x="150" y="34" width="180" height="250" rx="22" fill="#0e1a36" stroke="#4b6bb3" stroke-width="2"/>
-                  <rect x="166" y="70" width="110" height="30" rx="12" fill="#25386b"/>
-                  <rect x="204" y="112" width="110" height="30" rx="12" fill="#8b5cf6"/>
-                  <rect x="166" y="154" width="84" height="30" rx="12" fill="#25386b"/>
-                  <g transform="translate(206 160)"><rect x="56" y="0" width="52" height="24" rx="12" fill="#8b5cf6"/><path d="M68 12h4M76 8v8M84 6v12M92 9v6" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></g>
-                  <rect x="166" y="236" width="148" height="28" rx="14" fill="#1a2a52" stroke="#3a5596"/>
-                </g>
-                <g transform="translate(60 180)">
-                  <circle cx="34" cy="34" r="34" fill="#10b981" opacity=".15"/>
-                  <rect x="20" y="32" width="28" height="22" rx="4" fill="#10b981"/>
-                  <path d="M26 32v-6a8 8 0 0 1 16 0v6" fill="none" stroke="#10b981" stroke-width="4"/>
-                </g>
-                <text x="40" y="84" fill="#c7d2fe" font-family="system-ui, sans-serif" font-size="13">E2E · WebRTC · PWA</text>
-                <text x="40" y="56" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Chateyamo</text>
-              </svg>
-            </div>
-            <div class="project-body">
-              <p class="project-meta"><span data-i18n="proj.1.kind">Personal project</span> · 2026</p>
-              <h3 data-i18n="proj.1.title">Chateyamo – data-saving encrypted messenger</h3>
-              <p data-i18n="proj.1.desc">End-to-end encrypted messenger (text, voice messages, photos, calls), optimised for low data usage between Cameroon and Germany and installable as a Progressive Web App. Personal project, from the app to the self-hosted Linux server.</p>
-              <ul class="tags" aria-label="Technologies"><li>Expo / React Native</li><li>TypeScript</li><li>Node.js</li><li>libsodium</li><li>WebRTC</li><li>Linux · Oracle Cloud</li><li>Caddy</li></ul>
-              <p class="project-links"><a class="link-arrow" href="https://messagerie-eco.duckdns.org/installer" rel="noopener" target="_blank" data-i18n="proj.1.link">Installation guide (French)</a></p>
-            </div>
-          </article>
-
-          <article class="project">
-            <div class="project-media media-bridge">
-              <img src="img/bridge-connector.jpg" width="600" height="850" loading="lazy" alt="Bridge Connector app: home feed with project posts" data-i18n-alt="proj.2.alt" />
-            </div>
-            <div class="project-body">
-              <p class="project-meta"><span data-i18n="proj.2.kind">Professional project · Nobisoft</span> · 2024</p>
-              <h3 data-i18n="proj.2.title">Bridge Connector – marketplace app</h3>
-              <p data-i18n="proj.2.desc">Marketplace app connecting craftspeople and project owners: calls for tenders, contracts and payments in stages. I built the complete mobile front-end for Android and iOS, including chat, real-time notifications and payment integration.</p>
-              <ul class="tags" aria-label="Technologies"><li>React Native</li><li>TypeScript</li><li>GraphQL</li><li>RedwoodJS</li><li>PubNub</li><li>CinetPay</li></ul>
-              <p class="project-links"><a class="link-arrow" href="https://play.google.com/store/apps/details?id=com.bridgeconnector.app" rel="noopener" target="_blank" data-i18n="proj.2.link">View on Google Play</a></p>
-            </div>
-          </article>
-        </div>
-        <p class="more"><span data-i18n="proj.more">More code on</span> <a href="https://github.com/aberick-geek" rel="noopener" target="_blank">github.com/aberick-geek</a></p>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section class="section" id="skills" aria-labelledby="h-skills">
-      <div class="wrap">
-        <h2 id="h-skills" data-i18n="skills.title">Skills</h2>
-        <div class="skills">
-          <div class="skill-card">
-            <h3 data-i18n="skills.net">Networks &amp; Systems</h3>
-            <ul class="tags"><li>Linux (IGEL OS, Oracle Linux)</li><li data-i18n="skills.ip">IP network configuration</li><li>Thin Clients</li><li data-i18n="skills.hw">Hardware installation</li><li>systemd</li><li>Caddy / HTTPS</li><li data-i18n="tag.doc">IT documentation</li></ul>
-          </div>
-          <div class="skill-card">
-            <h3 data-i18n="skills.web">Web &amp; Mobile</h3>
-            <ul class="tags"><li>React Native</li><li>Expo</li><li>React</li><li>Next.js</li><li>TypeScript</li><li>JavaScript</li><li>GraphQL</li><li>REST APIs</li><li>HTML / CSS</li></ul>
-          </div>
-          <div class="skill-card">
-            <h3 data-i18n="skills.tools">Tools &amp; other languages</h3>
-            <ul class="tags"><li>Node.js</li><li>Java</li><li>Kotlin</li><li>PHP</li><li>Git / GitHub</li><li>Figma</li><li data-i18n="skills.test">Software testing</li></ul>
-          </div>
-          <div class="skill-card">
-            <h3 data-i18n="skills.lang">Languages</h3>
-            <dl class="langs">
-              <div><dt data-i18n="skills.de">German</dt><dd data-i18n="skills.deLvl">C1 (telc Deutsch C1 Hochschule, 2025)</dd></div>
-              <div><dt data-i18n="skills.fr">French</dt><dd data-i18n="skills.frLvl">Native</dd></div>
-              <div><dt data-i18n="skills.en">English</dt><dd data-i18n="skills.enLvl">Good, spoken and written</dd></div>
-            </dl>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EDUCATION -->
-    <section class="section alt" id="education" aria-labelledby="h-edu">
-      <div class="wrap">
-        <h2 id="h-edu" data-i18n="edu.title">Education</h2>
-        <ol class="edu">
-          <li>
-            <p class="when" data-i18n="edu.1.when">Oct 2025 – present</p>
-            <div>
-              <h3 data-i18n="edu.1.title">Bachelor in Computer Engineering (Technische Informatik – Embedded Systems)</h3>
-              <p class="org" data-i18n="edu.1.org">Berliner Hochschule für Technik (BHT), Berlin · 3rd semester, expected graduation 2029</p>
-            </div>
-          </li>
-          <li>
-            <p class="when" data-i18n="edu.2.when">Oct 2019 – Apr 2021</p>
-            <div>
-              <h3 data-i18n="edu.2.title">Academic Bachelor in Computer Science</h3>
-              <p class="org" data-i18n="edu.2.org">University of Douala, Cameroon</p>
-            </div>
-          </li>
-          <li>
-            <p class="when">2018 – 2019</p>
-            <div>
-              <h3 data-i18n="edu.3.title">Scientific Baccalaureate (Mathematics &amp; Physics)</h3>
-              <p class="org" data-i18n="edu.3.org">Lycée bilingue de Mambanda, Cameroon</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section contact" id="contact" aria-labelledby="h-contact">
-      <div class="wrap contact-inner">
-        <div>
-          <h2 id="h-contact" data-i18n="contact.title">Let’s talk</h2>
-          <p class="lead" data-i18n="contact.lead">I’m available immediately for working student, internship, apprenticeship or junior positions in Berlin. The fastest way to reach me is by email.</p>
-          <div class="cta">
-            <a class="btn btn-primary" href="mailto:ndemmenouke@gmail.com" data-i18n="contact.mail">Write an email</a>
-            <a class="btn btn-ghost" href="Lebenslauf-Aberick-Ndemmenou.pdf" download data-i18n="cta.cv">Download CV (PDF)</a>
-          </div>
-        </div>
-        <dl class="contact-list">
-          <div><dt data-i18n="contact.email">Email</dt><dd><a href="mailto:ndemmenouke@gmail.com">ndemmenouke@gmail.com</a></dd></div>
-          <div><dt data-i18n="contact.phone">Phone</dt><dd><a href="tel:+4915732209578">+49 157 32209578</a></dd></div>
-          <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/aberick-keiver-ndemmenou-tiodjio-a2036a238/" rel="noopener" target="_blank">aberick-keiver-ndemmenou-tiodjio</a></dd></div>
-          <div><dt>GitHub</dt><dd><a href="https://github.com/aberick-geek" rel="noopener" target="_blank">aberick-geek</a></dd></div>
-          <div><dt data-i18n="contact.loc">Location</dt><dd>Berlin, <span data-i18n="contact.country">Germany</span></dd></div>
-        </dl>
-      </div>
-    </section>
+    <noscript>
+      <section class="section"><div class="wrap">
+        <h1>Aberick Keiver Ndemmenou Tiodjio</h1>
+        <p>IT Working Student · Networks &amp; Systems · Web &amp; Mobile Development – Berlin.</p>
+        <p><a href="mailto:ndemmenouke@gmail.com">ndemmenouke@gmail.com</a> · <a href="Lebenslauf-Aberick-Ndemmenou.pdf">CV (PDF)</a></p>
+      </div></section>
+    </noscript>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>© 2026 Aberick Keiver Ndemmenou Tiodjio · <span data-i18n="footer.cv">CV in German (PDF)</span>: <a href="Lebenslauf-Aberick-Ndemmenou.pdf" download>Lebenslauf</a></p>
-    </div>
-  </footer>
+  <footer class="site-footer"><div class="wrap" id="footer"></div></footer>
 
   <script src="js/main.js" defer></script>
 </body>

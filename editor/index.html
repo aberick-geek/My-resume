@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Éditeur du portfolio</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="editor.css" />
+</head>
+<body>
+  <header class="bar">
+    <div class="bar-title">
+      <span class="logo" aria-hidden="true">AN</span>
+      <div>
+        <h1>Éditeur du portfolio</h1>
+        <p id="status" class="status" role="status">Chargement…</p>
+      </div>
+    </div>
+    <div class="bar-actions">
+      <button type="button" id="btn-folder" class="btn">📁 Relier le dossier du site</button>
+      <button type="button" id="btn-reset" class="btn">↺ Annuler les modifications</button>
+      <button type="button" id="btn-save" class="btn btn-primary">💾 Enregistrer</button>
+      <button type="button" id="btn-help" class="btn" aria-expanded="false" aria-controls="help">?</button>
+    </div>
+  </header>
+
+  <section id="help" class="help" hidden>
+    <h2>Comment ça marche</h2>
+    <ol>
+      <li><strong>Modifie</strong> les champs à gauche : l'aperçu à droite se met à jour tout de suite. Chaque texte a une version <b>EN</b> (anglais) et <b>DE</b> (allemand) ; si la version DE est vide, l'anglais est affiché.</li>
+      <li><strong>Ajoute</strong> une expérience, un projet ou une formation avec les boutons « + Ajouter ». Les flèches ↑ ↓ changent l'ordre, 🗑 supprime.</li>
+      <li>Pour les listes de technos : <b>une par ligne</b>. Si la traduction allemande diffère, écris <code>English | Deutsch</code>.</li>
+      <li><strong>Enregistre</strong> : la première fois, clique « Relier le dossier du site » et choisis le dossier <code>Documents\portfolio</code>. Ensuite « Enregistrer » écrit directement <code>content.json</code> (et les images ajoutées vont dans <code>img/</code>).</li>
+      <li><strong>Publie</strong> : une fois enregistré, il reste à pousser sur GitHub (Vercel met le site en ligne tout seul). Tu peux demander à Claude : « publie les modifications du portfolio ».</li>
+    </ol>
+    <p class="muted">Tes modifications non enregistrées sont gardées dans ce navigateur jusqu'à ce que tu les enregistres ou les annules. Fonctionne dans Chrome ou Edge.</p>
+  </section>
+
+  <div class="layout">
+    <aside class="panel">
+      <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+      <div id="form" class="form"></div>
+    </aside>
+
+    <section class="preview" aria-label="Aperçu">
+      <div class="preview-bar">
+        <div class="seg" role="group" aria-label="Langue de l'aperçu">
+          <button type="button" data-plang="en" aria-pressed="true">EN</button>
+          <button type="button" data-plang="de" aria-pressed="false">DE</button>
+        </div>
+        <div class="seg" role="group" aria-label="Thème de l'aperçu">
+          <button type="button" data-ptheme="light" aria-pressed="true">☀ Clair</button>
+          <button type="button" data-ptheme="dark" aria-pressed="false">☾ Sombre</button>
+        </div>
+        <div class="seg" role="group" aria-label="Taille de l'aperçu">
+          <button type="button" data-pview="desktop" aria-pressed="true">🖥 Ordinateur</button>
+          <button type="button" data-pview="mobile" aria-pressed="false">📱 Mobile</button>
+        </div>
+        <a class="open-site" href="../" target="_blank" rel="noopener">Ouvrir le site ↗</a>
+      </div>
+      <div class="frame-wrap" id="frame-wrap">
+        <iframe id="frame" src="../index.html?preview" title="Aperçu du portfolio"></iframe>
+      </div>
+    </section>
+  </div>
+
+  <script src="editor.js"></script>
+</body>
+</html>
