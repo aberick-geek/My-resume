@@ -21,7 +21,8 @@
         I("role", "Titre"),
         IA("lead", "Présentation"),
         IA("seeking", "Postes recherchés"),
-        { key: "cv", type: "file", label: "CV (PDF)", accept: "application/pdf", hint: "Le fichier téléchargé par le bouton « Download CV »." }
+        { key: "cv", type: "file", label: "CV allemand – Lebenslauf (PDF)", accept: "application/pdf", hint: "Téléchargé depuis la version DE du site." },
+        { key: "cvEn", type: "file", label: "CV anglais (PDF)", accept: "application/pdf", hint: "Téléchargé depuis la version EN du site. Vide = le CV allemand." }
       ] },
     { key: "facts", tab: "Points clés", type: "list", itemLabel: "Point clé", summary: title,
       intro: "La bande de 4 points sous l'en-tête. Idéalement 4 (ou 2).",

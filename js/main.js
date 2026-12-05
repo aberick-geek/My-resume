@@ -15,7 +15,7 @@
       "technologies": "Technologies", "moreCode": "More code on",
       "contactTitle": "Let’s talk", "writeEmail": "Write an email",
       "email": "Email", "phone": "Phone", "location": "Location",
-      "footerCv": "CV in German (PDF)"
+      "footerCv": "CV (PDF)"
     },
     de: {
       "skip": "Zum Inhalt springen", "menu": "Menü", "theme": "Dunkler Modus",
@@ -27,7 +27,7 @@
       "technologies": "Technologien", "moreCode": "Mehr Code auf",
       "contactTitle": "Kontakt", "writeEmail": "E-Mail schreiben",
       "email": "E-Mail", "phone": "Telefon", "location": "Ort",
-      "footerCv": "Lebenslauf auf Deutsch (PDF)"
+      "footerCv": "Lebenslauf (PDF)"
     }
   };
   var META = {
@@ -71,6 +71,7 @@
   function render() {
     if (!content) return;
     var c = content, p = c.profile || {}, k = c.contact || {};
+    var cv = lang === "en" && p.cvEn ? p.cvEn : p.cv; // English CV on the English page
     var h = "";
 
     // Hero
@@ -81,7 +82,7 @@
     if (has(p.lead)) h += '<p class="lead">' + esc(t(p.lead)) + "</p>";
     if (has(p.seeking)) h += '<p class="seeking">' + esc(t(p.seeking)) + "</p>";
     h += '<div class="cta">';
-    if (p.cv) h += '<a class="btn btn-primary" href="' + esc(p.cv) + '" download>' + DL + "<span>" + esc(u("cv")) + "</span></a>";
+    if (cv) h += '<a class="btn btn-primary" href="' + esc(cv) + '" download>' + DL + "<span>" + esc(u("cv")) + "</span></a>";
     h += '<a class="btn btn-ghost" href="#contact">' + esc(u("getInTouch")) + "</a></div>";
     h += '<ul class="social" aria-label="' + esc(u("profiles")) + '">';
     if (k.linkedin) h += '<li><a href="' + esc(k.linkedin) + '"' + EXT + ">LinkedIn</a></li>";
@@ -158,7 +159,7 @@
     if (has(k.lead)) h += '<p class="lead">' + esc(t(k.lead)) + "</p>";
     h += '<div class="cta">';
     if (k.email) h += '<a class="btn btn-primary" href="mailto:' + esc(k.email) + '">' + esc(u("writeEmail")) + "</a>";
-    if (p.cv) h += '<a class="btn btn-ghost" href="' + esc(p.cv) + '" download>' + esc(u("cv")) + "</a>";
+    if (cv) h += '<a class="btn btn-ghost" href="' + esc(cv) + '" download>' + esc(u("cv")) + "</a>";
     h += '</div></div><dl class="contact-list">';
     if (k.email) h += "<div><dt>" + esc(u("email")) + '</dt><dd><a href="mailto:' + esc(k.email) + '">' + esc(k.email) + "</a></dd></div>";
     if (k.phone) h += "<div><dt>" + esc(u("phone")) + '</dt><dd><a href="' + esc(telHref(k.phone)) + '">' + esc(k.phone) + "</a></dd></div>";
@@ -170,7 +171,7 @@
     main.innerHTML = h;
 
     document.getElementById("footer").innerHTML = "<p>© " + new Date().getFullYear() + " " + esc(p.firstName) + " " + esc(p.lastName) +
-      (p.cv ? " · " + esc(u("footerCv")) + ': <a href="' + esc(p.cv) + '" download>' + (lang === "de" ? "Lebenslauf" : "CV") + "</a>" : "") + "</p>";
+      (p.cv || p.cvEn ? " · " + esc(u("footerCv")) + ": " + [p.cvEn ? '<a href="' + esc(p.cvEn) + '" download hreflang="en">English</a>' : "", p.cv ? '<a href="' + esc(p.cv) + '" download hreflang="de">Deutsch</a>' : ""].filter(Boolean).join(" · ") : "") + "</p>";
     var bn = document.getElementById("brand-name");
     if (bn && p.shortName) bn.textContent = p.shortName;
 

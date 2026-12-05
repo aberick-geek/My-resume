@@ -15,7 +15,8 @@
       "en": "Looking for: working student (up to 20 h/week during the semester), internship, apprenticeship or junior role – in IT administration, networks & security or web/mobile development.",
       "de": "Ich suche: Werkstudentenstelle (bis 20 Std./Woche im Semester), Praktikum, Ausbildung oder Junior-Stelle – in IT-Administration, Netzwerk & Sicherheit oder Web-/Mobile-Entwicklung."
     },
-    "cv": "Lebenslauf-Aberick-Ndemmenou.pdf"
+    "cv": "Lebenslauf-Aberick-Ndemmenou.pdf",
+    "cvEn": "CV-Aberick-Ndemmenou-EN.pdf"
   },
   "facts": [
     { "title": { "en": "Hospital IT infrastructure", "de": "Krankenhaus-IT-Infrastruktur" }, "text": { "en": "Thin clients, IGEL OS, network integration – since Nov 2025", "de": "Thin Clients, IGEL OS, Netzwerkeinbindung – seit Nov. 2025" } },
